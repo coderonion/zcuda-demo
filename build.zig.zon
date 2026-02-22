@@ -1,0 +1,13 @@
+.{
+    .name = .zcuda_demo,
+    .version = "0.2.0",
+    .minimum_zig_version = "0.16.0-dev.2535+b5bd49460",
+    .fingerprint = 0x72abb31d532dcdee,
+    .paths = .{""},
+    .dependencies = .{
+        .zcuda = .{
+            .url = "https://github.com/coderonion/zcuda/archive/refs/tags/v0.2.0.tar.gz",
+            .hash = "zcuda-0.2.0-l8aOx0j0FAD9dZF4taIeIcsDIdX-qMDbj8oIUdtG7hTp",
+        },
+    },
+}
